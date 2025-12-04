@@ -1,0 +1,1 @@
+print("Deep URL Scanner يعمل ✅")

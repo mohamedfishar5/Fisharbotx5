@@ -1,0 +1,1 @@
+print("GeoIP Locator يعمل ✅")

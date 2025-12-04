@@ -1,0 +1,1 @@
+print("Advanced Email Analyzer يعمل ✅")

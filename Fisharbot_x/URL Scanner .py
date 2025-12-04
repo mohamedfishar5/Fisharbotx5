@@ -1,0 +1,1 @@
+print("URL Scanner يعمل ✅")

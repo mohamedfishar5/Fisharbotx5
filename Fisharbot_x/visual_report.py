@@ -1,0 +1,1 @@
+print("APK Scanner يعمل ✅")

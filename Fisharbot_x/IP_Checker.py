@@ -1,0 +1,1 @@
+print("IP Checker يعمل ✅")

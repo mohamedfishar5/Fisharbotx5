@@ -1,0 +1,5 @@
+mkdir -p ~/FisharBotX/.buildozer/android/platform/python-for-android/include
+ln -sf /data/data/com.termux/files/usr/include/zlib.h ~/FisharBotX/.buildozer/android/platform/python-for-android/include/zlib.h
+
+mkdir -p ~/FisharBotX/.buildozer/android/platform/python-for-android/libs
+ln -sf /data/data/com.termux/files/usr/lib/libz.so ~/FisharBotX/.buildozer/android/platform/python-for-android/libs/libz.so
